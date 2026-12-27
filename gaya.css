@@ -37,7 +37,7 @@ nav.isi a:hover{border-color:var(--emas)}
 .lead{font-size:18px}
 ol.bab{columns:2;column-gap:32px;padding-left:0;list-style:none}
 ol.bab li{break-inside:avoid;margin-bottom:6px}
-ol.bab a,td.w a{font:600 13px ui-monospace,Consolas,monospace;margin-right:6px}
+ol.bab a,td.w a,ol.bab span,td.w span{font:600 13px ui-monospace,Consolas,monospace;margin-right:6px}
 .alat{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
 #f-hit{font:13px system-ui,sans-serif;color:var(--pudar)}
 .gulir{overflow-x:auto;border:1px solid var(--garis);border-radius:8px;background:#fffaf0}
