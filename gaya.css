@@ -48,7 +48,7 @@ table.klaim td:nth-child(3),table.klaim td:nth-child(4),table.klaim td:nth-child
 table.klaim td:nth-child(3) a{white-space:nowrap}
 section[id]{scroll-margin-top:96px}
 table.klaim td:nth-child(2){min-width:300px}
-.lencana{display:inline-block;font:600 11px system-ui,sans-serif;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.lencana{display:inline-block;font:600 11px system-ui,sans-serif;padding:2px 8px;border-radius:99px;}
 .lencana.kuat{background:#dfe8d6;color:var(--hijau)}
 .lencana.tafsir{background:#f3dfd0;color:var(--merah)}
 .lencana.hitung{background:#e8e1f0;color:#4a3d6b}
@@ -78,3 +78,9 @@ details.form summary{cursor:pointer;font-weight:700}
  body{background:#fff;font-size:11pt}.gulir{overflow:visible;border:0}th{position:static}a{color:inherit;text-decoration:none}
  h2{break-after:avoid}tr,figure,.debat{break-inside:avoid}}
 .teks-asli{font-style:italic;font-family:"Noto Serif","Noto Serif TC","Songti TC",Georgia,serif;overflow-wrap:anywhere}
+
+/* tema dengan beberapa video */
+.tombol.lain{background:none;color:var(--tinta);border:1px solid var(--tinta);padding:8px 15px}
+ul.video{list-style:none;padding:0;margin:0}
+ul.video li{padding:7px 0;border-bottom:1px solid var(--garis)}
+tr.pisah td{background:var(--kertas2);font-weight:700}

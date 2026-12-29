@@ -20,11 +20,12 @@
   if(fb){
     var saring=function(){
       var n=0,k=ft.value.toLowerCase().trim();
-      qa('table.klaim tbody tr').forEach(function(r){
+      qa('table.klaim tbody tr:not(.pisah)').forEach(function(r){
         var ok=(!fb.value||r.dataset.bab===fb.value)&&(!fs.value||r.dataset.sumber.split(' ').indexOf(fs.value)>=0)&&(!k||r.textContent.toLowerCase().indexOf(k)>=0);
         r.classList.toggle('sembunyi',!ok); if(ok)n++;
       });
-      hit.textContent=n+' / '+qa('table.klaim tbody tr').length;
+      qa('table.klaim tr.pisah').forEach(function(p){var s=p.nextElementSibling,ada=false;while(s&&!s.classList.contains('pisah')){if(!s.classList.contains('sembunyi')){ada=true;break}s=s.nextElementSibling}p.classList.toggle('sembunyi',!ada)});
+      hit.textContent=n+' / '+qa('table.klaim tbody tr:not(.pisah)').length;
     };
     [fb,fs].forEach(function(x){x.addEventListener('change',saring)}); ft.addEventListener('input',saring); saring();
   }
