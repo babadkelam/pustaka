@@ -84,3 +84,5 @@ details.form summary{cursor:pointer;font-weight:700}
 ul.video{list-style:none;padding:0;margin:0}
 ul.video li{padding:7px 0;border-bottom:1px solid var(--garis)}
 tr.pisah td{background:var(--kertas2);font-weight:700}
+
+main{overflow-wrap:break-word}ol.pustaka li,.asli,.kutip,.tidak li,.debat li{overflow-wrap:anywhere}
